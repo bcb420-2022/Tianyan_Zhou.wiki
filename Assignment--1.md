@@ -1,6 +1,6 @@
 # Objectives:
-## Learn from lecture 1-lecture 5 on the materials of data processing.
-## Maturely obtain the interested dataset, do data cleaning, data grouping, and normalization.
+Learn from lecture 1-lecture 5 on the materials of data processing.
+Maturely obtain the interested dataset, do data cleaning, data grouping, and normalization.
 
 # Time
 expected: 12hr
