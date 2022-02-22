@@ -8,7 +8,8 @@ actual: 48hr
 completed on 2022-02-22
 
 # Procedures
-## Packages: Load all the required packages including BioMart, BiocManager, EOmetadb, etc.
+## Packages: 
+Load all the required packages including BioMart, BiocManager, EOmetadb, etc.
 ## Data selection: 
 create a sql search in the GEOmetadb.sqlite, looking for a dataset with a submission date after 2015, associated 
 with cancer, homo sapiens, and high-throughput sequencing. The dataset chose is GSE162004, which studied how YTHDF2 inhibits gastric cancer cell growth by regulating the FOXC2 signaling pathway.
@@ -19,7 +20,8 @@ Filter the weakly expressed and noninformative data by using cpms
 create a Pre-normalization data2plot and density plot of the dataset. 
 check duplicated genes: there is no duplicated genes in the dataset.
 ## Grouping the data
-## Data mapping: convert the ensemble ids into HGNC ids. 
+## Data mapping: 
+convert the ensemble ids into HGNC ids. 
 ## Normalization:
 use TMM as a method for normalization.
 
