@@ -19,8 +19,8 @@ find a unique annotation dataset for human genes and answer the questions outlin
 
 
 ## 2. When and where was it published? Was it published?
-It was originally published in 2009 in Genome Biol. 10(11):R130, with the following link [BioGPS: an extensible and customizable portal for querying and organizing gene annotation resources](https://pubmed.ncbi.nlm.nih.gov/19919682/).
-Its latest update was published in 2016 in Nucleic Acid, with the following link [BioGPS: building your own mash-up of gene annotations and expression profiles](https://pubmed.ncbi.nlm.nih.gov/26578587/).
+* It was originally published in 2009 in Genome Biol. 10(11):R130, with the following link [BioGPS: an extensible and customizable portal for querying and organizing gene annotation resources](https://pubmed.ncbi.nlm.nih.gov/19919682/).
+* Its latest update was published in 2016 in Nucleic Acid, with the following link [BioGPS: building your own mash-up of gene annotations and expression profiles](https://pubmed.ncbi.nlm.nih.gov/26578587/).
 
 ## 3.  Is this annotation set updated regularly or is it a static source?
 This annotation set is a static source since I did not find some update messages. 
@@ -34,13 +34,13 @@ The data can be found at [http://biogps.org/dataset/](http://biogps.org/dataset/
 * There are other formats options: JSON and XML. 
 
 ## 6. What identifiers are associated with these annotations?
-The gene identifiers include: symbol, description, accessions(NCBI gene, Ensembl, OMIM), aliases, genome location, GO function(molecular function, biological process, cellular component),interpro, transcripts(NCBI, Ensembl), and reporters. 
+* The gene identifiers include: symbol, description, accessions(NCBI gene, Ensembl, OMIM), aliases, genome location, GO function(molecular function, biological process, cellular component),interpro, transcripts(NCBI, Ensembl), and reporters. 
 * Some identifiers of gene annotation might include: proteins(NCBI, Ensembl)
 
 
 # Conclusion and Outlook:
-BioGPS is a powerful tool for querying different gene annotation data.
-I will start to work on Assignment 2 soon
+* BioGPS is a powerful tool for querying different gene annotation data.
+* I will start to work on Assignment 2 soon
 
 # References:
 * Wu C, Jin X, Tsueng G, Afrasiabi C, and Su AI (2016) BioGPS: building your own mash-up of gene annotations and expression profiles. Nucl. Acids Res. 44(D1): D313-D316. (*Database Issue*)
