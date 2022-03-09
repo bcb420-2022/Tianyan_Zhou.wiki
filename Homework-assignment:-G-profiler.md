@@ -5,7 +5,12 @@
 * Finished date: 2022-03-08
 
 # Process
-* 
+1. Go to G profiler[g:profiler ](https://biit.cs.ut.ee/gprofiler/gost)
+2. Pasting the gene sets list into the input.
+3. The setting: 
+* Data sources : Reactome, Go biologoical process, and Wiki pathways
+* Multiple hypothesis testing - Benjamini hochberg
+
 # Results
 1. What is the top term returned in each data source?
 * GO:Biological process: immune system process
